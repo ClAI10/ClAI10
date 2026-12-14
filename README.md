@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Ali Alshehri
 
-<!--
-**ClAI10/ClAI10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cloud & AI Infrastructure | Computer Science Graduate
 
-Here are some ideas to get you started:
+Architect. Secure. Deploy. Operate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a Computer Science graduate passionate about building secure, reliable, and cost-aware cloud and AI infrastructure.
+
+My projects focus on practical engineering, system architecture, automation, security, and solving real-world technical challenges.
+
+## Engineering Focus
+
+- Cloud & AI Infrastructure
+- Forward Deployed Engineering (FDE)
+- DevOps & Site Reliability Engineering
+- Cybersecurity & Network Security
+- FinOps & Cost Optimization
+- Software Engineering & Quality Assurance
+
+## Selected Projects
+
+| Project | Description | Status |
+|---|---|---|
+| [AiCl PQC Lab](https://github.com/ClAI10/aicl-pqc-lab) | Post-Quantum Cryptography & Network Security | Released |
+| AiCl Infra | Secure Cloud & AI Infrastructure Platform | In Development |
+| LogiSentry | Logistics Exception Management System | In Development |
+
+## Technologies
+
+Python · AWS · Docker · Linux · Terraform · Git  
+FastAPI · PostgreSQL · TypeScript · Next.js · ONNX
+
+## Engineering Principles
+
+- Security by Design
+- Reliability & Observability
+- Evidence-Based Engineering
+- Automation & Reproducibility
+- Cost Awareness
+- Continuous Learning
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/ali-alshehri-76238a44b/)
+- Riyadh, Saudi Arabia
